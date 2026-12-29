@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Study",
+  "description": "AI-powered university learning ecosystem with document analysis, streaming personal tutor, live voice AI, spaced-repetition flashcards, graded exams, real-time student community, and human tutor marketplace.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
